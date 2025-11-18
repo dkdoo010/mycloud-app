@@ -1,0 +1,8 @@
+<script>
+  // Rest와 Restful API차이점에 대해 나는 말할 수 있다.
+  //console.log('getRestAction.html페이지 호출');
+  //const paramsString = "email=apple@hot.com&password=12345678";
+  console.log(window.location.search);
+  let searchParams = new URLSearchParams(paramsString);
+  console.log(`email : ${searchParams.get("email")}, password : ${searchParams.get("password")}`);
+</script>
